@@ -1,0 +1,3 @@
+Faithful PiloteEdition Mine v2.1.0
+Modifications : PiloteCode
+Textures d'origine : équipe Paladium (pack officiel et mods du serveur)

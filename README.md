@@ -11,7 +11,7 @@ Pack de textures pour Paladium (Minecraft 1.7.10), en deux versions :
 | Version | Ce que ça change |
 | --- | --- |
 | **Classic** | Un contour coloré d'un pixel sur tous les minerais. Rien d'autre. |
-| **Mine** | Classic + minerais légèrement éclaircis + blocs d'environnement très assombris, pour que les minerais ressortent. Les particules d'ambiance de la dimension minage sont gardées mais très assombries. |
+| **Mine** | Classic + minerais légèrement éclaircis + blocs d'environnement très assombris, pour que les minerais ressortent. Les particules d'ambiance et la brume lumineuse de la dimension minage sont gardées mais très atténuées. |
 
 Ce ne sont que des textures : aucun bloc rendu transparent, aucun x-ray.
 
@@ -19,13 +19,12 @@ Ce ne sont que des textures : aucun bloc rendu transparent, aucun x-ray.
 
 1. Télécharger le `.zip` voulu dans la [dernière release](../../releases/latest).
 2. Le déposer dans `.paladium/resourcepacks`.
-3. Dans le jeu, l'activer **au-dessus du pack officiel de Paladium**.
-
-Le pack ne contient que les textures modifiées. Tout le reste vient du pack officiel placé en dessous, ou des textures par défaut du jeu si le pack officiel n'est pas activé.
+3. L'activer dans le jeu. Le pack est autonome : il contient déjà les textures du pack officiel de Paladium, pas besoin d'en activer un autre.
+4. Pour la version Mine, relancer le jeu une fois le pack activé : la réduction de la brume lumineuse n'est prise en compte qu'au lancement.
 
 ### Si le jeu retire tous les packs après la sélection
 
-Au premier changement de resource pack d'une session, il arrive que le jeu désactive tous les packs. Il suffit de les re-sélectionner une deuxième fois. Une fois activé, le pack reste actif aux lancements suivants.
+Au premier changement de resource pack d'une session, il arrive que le jeu désactive tous les packs. Il suffit de le re-sélectionner une deuxième fois. Une fois activé, le pack reste actif aux lancements suivants.
 
 ## Contenu du dépôt
 
@@ -38,4 +37,4 @@ Le numéro de version est dans `VERSION` (format `majeur.mineur.patch`) et dans 
 
 ## Crédits
 
-Textures d'origine : équipe Paladium. Modifications : PiloteCode.
+Basé sur le pack officiel de Paladium (crédits dans `credits.txt` de chaque pack). Modifications : PiloteCode.

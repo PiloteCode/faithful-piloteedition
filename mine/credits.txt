@@ -11,6 +11,9 @@
 - SweetyGamer2
 
 
-##Faithful PiloteEdition Mine v2.1.8##
+##Faithful PiloteEdition Mine v2.1.9##
 - PiloteCode
 - Géodes colorées selon leur rareté : pack « colored_geode » (Code créateur Tytouine)
+
+Pack non officiel : il n'a pas été validé par le staff de Paladium.
+Utilisation à vos risques (use at your own risk).

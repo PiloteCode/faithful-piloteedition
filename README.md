@@ -16,7 +16,12 @@ Pack de textures pour Paladium (Minecraft 1.7.10), en trois versions :
 | **Mine** | Classic + minerais légèrement éclaircis + blocs d'environnement très assombris, pour que les minerais ressortent. Les particules d'ambiance et la brume lumineuse de la dimension minage sont gardées mais très atténuées, et l'eau toxique verte est assombrie et moins opaque. Les géodes sont colorées selon leur rareté (vert, bleu, violet, rouge) et agrandies à la taille d'un bloc. |
 | **Mine Darker Edition** | Comme Mine, avec les blocs d'environnement encore plus sombres. |
 
+Dans les trois versions, les cœurs restent rouges sous l'effet Wither, avec une petite tête de Wither dessus à la place des cœurs noirs.
+
 Ce ne sont que des textures : aucun bloc rendu transparent, aucun x-ray.
+
+> [!WARNING]
+> **Pack non officiel : il n'a pas été validé par le staff de Paladium.** Utilisation à vos risques (*use at your own risk*).
 
 ## Installation
 

@@ -11,7 +11,7 @@
 - SweetyGamer2
 
 
-##Faithful PiloteEdition Mine Darker Edition v2.1.9##
+##Faithful PiloteEdition Mine Darker Edition v2.1.10##
 - PiloteCode
 - Géodes colorées selon leur rareté : pack « colored_geode » (Code créateur Tytouine)
 
